@@ -1,7 +1,9 @@
 // Problem: Two Sum
 // Pattern: loop
-// Time Complexity: O(n)
-// Space Complexity: O(n)
+// Time Complexity: O(n^2)
+// Space Complexity: O(1)
+#include <vector>
+using namespace std;
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
